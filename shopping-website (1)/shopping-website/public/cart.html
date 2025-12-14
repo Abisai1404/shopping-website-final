@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">My Store</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1>🛒 Your Shopping Cart</h1>
+
+    <!-- Cart items rendered by script.js -->
+    <div id="cartItems"></div>
+
+    <hr>
+
+    <!-- Total price -->
+    <h2 id="totalPrice">Total: $0</h2>
+
+    <!-- Customer details for the order -->
+    <h3>Customer details</h3>
+
+    <label>
+      Name:
+      <input type="text" id="customerName" required>
+    </label>
+    <br>
+
+    <label>
+      Email:
+      <input type="email" id="customerEmail" required>
+    </label>
+    <br>
+
+    <label>
+      Address:
+      <input type="text" id="customerAddress" required>
+    </label>
+    <br>
+
+    <label>
+      Phone:
+      <input type="text" id="customerPhone">
+    </label>
+    <br><br>
+
+    <!-- Cart actions -->
+    <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+    <button onclick="checkout()">Checkout (Save Order)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

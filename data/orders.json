@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1763511454453,
+    "items": [
+      {
+        "id": 1,
+        "name": "T-Shirt",
+        "price": 15,
+        "image": "tshirt.jpg",
+        "quantity": 1
+      },
+      {
+        "id": 2,
+        "name": "Shoes",
+        "price": 50,
+        "image": "shoes.jpg",
+        "quantity": 1
+      }
+    ],
+    "total": 65,
+    "createdAt": "2025-11-19T00:17:34.453Z"
+  },
+  {
+    "id": 1763513557561,
+    "items": [
+      {
+        "id": 1,
+        "name": "T-Shirt",
+        "price": 15,
+        "image": "tshirt.jpg",
+        "quantity": 2
+      },
+      {
+        "id": 3,
+        "name": "Watch",
+        "price": 120,
+        "image": "watch.jpg",
+        "quantity": 2
+      }
+    ],
+    "total": 270,
+    "createdAt": "2025-11-19T00:52:37.561Z"
+  },
+  {
+    "id": 1763514954571,
+    "items": [
+      {
+        "id": 4,
+        "name": "Hoodie",
+        "price": 40,
+        "image": "hoodie.jpg",
+        "quantity": 2
+      },
+      {
+        "id": 6,
+        "name": "Bag",
+        "price": 30,
+        "image": "bag.jpg",
+        "quantity": 2
+      }
+    ],
+    "total": 140,
+    "createdAt": "2025-11-19T01:15:54.571Z"
+  }
+]

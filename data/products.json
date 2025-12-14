@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "T-Shirt", "price": 15, "image": "tshirt.jpg", "category": "Apparel" },
+  { "id": 2, "name": "Shoes",  "price": 50, "image": "shoes.jpg", "category": "Footwear" },
+  { "id": 3, "name": "Watch",  "price": 120, "image": "watch.jpg", "category": "Accessories" },
+  { "id": 4, "name": "Hoodie", "price": 40, "image": "hoodie.jpg", "category": "Apparel" },
+  { "id": 5, "name": "Jeans",  "price": 60, "image": "jeans.jpg", "category": "Apparel" },
+  { "id": 6, "name": "Bag",    "price": 30, "image": "bag.jpg", "category": "Accessories" }
+]

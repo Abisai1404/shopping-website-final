@@ -1,0 +1,8 @@
+# Dependencies (Do not upload this huge folder)
+/node_modules
+
+# Logs and build files
+npm-debug.log*
+
+# Data files (Exclude generated orders file)
+/data/orders.json
